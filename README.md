@@ -18,11 +18,6 @@ sha512sum -c SHA512SUMS
 b2sum -c BLAKE2BSUMS
 ```
 
-## gravbattle
-
-- `gravbattle-0.1.0.tar.gz` — source archive from the private upstream
-  repository at commit `25cd9fd990f9507c6374770e5da6466ba1605de9`.
-
 ## Go dependency bundles
 
 Pre-populated `GOMODCACHE` archives (`go-mod/cache` only) for packages that
